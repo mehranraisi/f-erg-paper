@@ -13,8 +13,6 @@
       }
     });
   }
-  document.querySelectorAll('a[href="#"] .status').forEach((status) => status.closest('a').addEventListener('click', (event) => event.preventDefault()));
-
   const sectionLinks = [...document.querySelectorAll('.nav-links a')];
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
@@ -48,22 +46,4 @@
     window.setTimeout(() => { copyButton.textContent = 'Copy'; copyStatus.textContent = ''; }, 2200);
   });
 
-  document.querySelectorAll('[data-comparison]').forEach((comparison) => {
-    const button = comparison.querySelector('.sync-button');
-    const videos = [...comparison.querySelectorAll('video')];
-    if (!button || videos.length !== 2) return;
-    button.addEventListener('click', async () => {
-      if (videos.some((video) => !video.paused && !video.ended)) {
-        videos.forEach((video) => video.pause()); button.textContent = 'Play comparison together'; return;
-      }
-      videos.forEach((video) => { video.currentTime = 0; video.muted = true; });
-      const starts = await Promise.allSettled(videos.map((video) => video.play()));
-      if (starts.some((result) => result.status === 'rejected')) {
-        videos.forEach((video) => video.pause()); button.textContent = 'Videos unavailable';
-      } else button.textContent = 'Pause comparison';
-    });
-    videos.forEach((video) => video.addEventListener('ended', () => {
-      if (videos.every((item) => item.ended || item.paused)) button.textContent = 'Play comparison together';
-    }));
-  });
 })();
