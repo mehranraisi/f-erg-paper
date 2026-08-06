@@ -1,0 +1,49 @@
+# Research code and local work
+src/
+source/
+scripts/
+experiments/
+simulation/
+config/
+configs/
+launch/
+ros/
+controller/
+controllers/
+data/
+datasets/
+results/raw/
+private/
+confidential/
+internal/
+*.yaml
+*.yml
+*.bag
+*.db3
+*.mat
+*.npy
+*.npz
+*.csv
+*.pkl
+*.pickle
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Editing and source-media files
+*.psd
+*.ai
+*.aep
+*.prproj
+*.blend
+*.kra
+
+# Large original recordings
+*_raw.mp4
+*_original.mp4
+*_uncompressed.mp4
+
+# Local video-composition working files
+assets/videos/video_generate/

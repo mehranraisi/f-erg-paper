@@ -1,0 +1,1381 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1280"
+   height="600"
+   overflow="hidden"
+   version="1.1"
+   id="svg174"
+   sodipodi:docname="Graphical_Abstract.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview174"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.79254885"
+     inkscape:cx="562.74134"
+     inkscape:cy="386.72695"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg174" />
+  <defs
+     id="defs1">
+    <clipPath
+       id="clip0">
+      <rect
+         x="0"
+         y="0"
+         width="1280"
+         height="720"
+         id="rect1" />
+    </clipPath>
+  </defs>
+  <g
+     clip-path="url(#clip0)"
+     id="g174"
+     transform="translate(0,-86)">
+    <path
+       d="m 15.5001,134.365 c 0,-17.046 13.8102,-30.865 30.846,-30.865 H 363.734 c 0.529,155.16 -11.255,145.037 38.265,144.983 0.501,100.207 1.501,181.395 1.501,329.152 0,17.046 -13.81,30.865 -30.846,30.865 H 46.3461 c -17.0358,0 -30.846,-13.819 -30.846,-30.865 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       stroke-dasharray="12, 9"
+       fill="#faeedb"
+       fill-rule="evenodd"
+       id="path2" />
+    <path
+       d="m 448.5,134.267 c 0,-16.992 13.775,-30.767 30.767,-30.767 h 325.466 c 16.992,0 30.767,13.775 30.767,30.767 v 443.466 c 0,16.992 -13.775,30.767 -30.767,30.767 H 479.267 c -16.992,0 -30.767,-13.775 -30.767,-30.767 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       stroke-dasharray="12, 9"
+       fill="#deecf4"
+       fill-rule="evenodd"
+       id="path3" />
+    <path
+       d="m 880.5,261.988 c 72.03,-0.708 55.107,3.726 54.856,-157.528 l 302.294,-0.96 c 17.04,0 30.85,13.802 30.85,30.828 v 442.744 c 0,17.026 -13.81,30.828 -30.85,30.828 l -159.3,1.6 C 1074.12,414.864 1116.06,437.723 883.034,436.427 881.3,262.344 880.5,367.016 880.5,261.988 Z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       stroke-dasharray="12, 9"
+       fill="#e1e3eb"
+       fill-rule="evenodd"
+       id="path4" />
+    <path
+       d="m 885.5,471.347 c 0,-7.647 6.2,-13.847 13.847,-13.847 h 134.303 c 7.65,0 13.85,6.2 13.85,13.847 v 107.306 c 0,7.648 -6.2,13.847 -13.85,13.847 H 899.347 c -7.647,0 -13.847,-6.199 -13.847,-13.847 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d6dae7"
+       fill-rule="evenodd"
+       id="path5" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="700"
+       font-size="24px"
+       transform="translate(59.1166,644)"
+       id="text5">Component 1:</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(211.117,644)"
+       id="text6">Task Reference</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(173.283,673)"
+       id="text7">Builder</text>
+    <path
+       d="m 25.5001,180 c 0,-10.217 8.2828,-18.5 18.5003,-18.5 H 158 c 10.217,0 18.5,8.283 18.5,18.5 v 74 c 0,10.217 -8.283,18.5 -18.5,18.5 H 44.0004 c -10.2175,0 -18.5003,-8.283 -18.5003,-18.5 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#f6e5dc"
+       fill-rule="evenodd"
+       id="path7" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(38.1534,195)"
+       id="text8">Desired Joint</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(53.1534,224)"
+       id="text9">Reference</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(87.9334,255)"
+       id="text10">𝒒</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="19.4667px"
+       transform="translate(104.1,260)"
+       id="text11">𝒓</text>
+    <path
+       d="m 25.5001,353.001 c 0,-12.427 10.0738,-22.501 22.5004,-22.501 H 138 c 12.426,0 22.5,10.074 22.5,22.501 V 451 c 0,12.426 -10.074,22.5 -22.5,22.5 H 48.0005 C 35.5739,473.5 25.5001,463.426 25.5001,451 Z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#f6e5dc"
+       fill-rule="evenodd"
+       id="path11" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(54.34,362)"
+       id="text12">Desired</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(39.6733,391)"
+       id="text13">Interaction</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(41.6733,420)"
+       id="text14">Command</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(66.2,451)"
+       id="text15">𝒉</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="19.4667px"
+       transform="translate(83.0333,456)"
+       id="text16">𝒅𝒆𝒔</text>
+    <path
+       d="m 176.5,352.04 c 0,-11.896 9.644,-21.54 21.54,-21.54 h 166.92 c 11.896,0 21.54,9.644 21.54,21.54 v 213.92 c 0,11.896 -9.644,21.54 -21.54,21.54 H 198.04 c -11.896,0 -21.54,-9.644 -21.54,-21.54 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#f6e5dc"
+       fill-rule="evenodd"
+       id="path16" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(204.282,357)"
+       id="text17">Task</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(249.276,357)"
+       id="text18">-</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(257.276,357)"
+       id="text19">Dependent</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(185.449,386)"
+       id="text20">Interaction Selector</text>
+    <path
+       d="m 186.5,417.334 c 0,-7.088 5.746,-12.834 12.834,-12.834 h 164.333 c 7.087,0 12.833,5.746 12.833,12.834 v 51.333 c 0,7.087 -5.746,12.833 -12.833,12.833 H 199.334 c -7.088,0 -12.834,-5.746 -12.834,-12.833 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#f6e5dc"
+       fill-rule="evenodd"
+       id="path20" />
+    <path
+       d="m 186.5,506.334 c 0,-7.088 5.746,-12.834 12.834,-12.834 h 163.332 c 7.088,0 12.834,5.746 12.834,12.834 v 51.333 c 0,7.087 -5.746,12.833 -12.834,12.833 H 199.334 c -7.088,0 -12.834,-5.746 -12.834,-12.833 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#f6e5dc"
+       fill-rule="evenodd"
+       id="path21" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(199.843,432)"
+       id="text21">Ext</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(233.177,432)"
+       id="text22">-</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(241.177,432)"
+       id="text23">Force Comp:</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(244.843,463)"
+       id="text24">𝒉</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="17.52px"
+       transform="translate(260.01,468)"
+       id="text25">𝒓</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(277.003,463)"
+       id="text26">=</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(298.337,463)"
+       id="text27" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(307.003,463)"
+       id="text28">𝒉</text>
+    <path
+       d="m 7.37109,-16.1719 5.95311,2.8946 -0.3398,0.7382 -6.26956,-2.1211 H 6.58594 L 0.328125,-12.5391 0,-13.2773 5.80078,-16.1719 Z"
+       transform="translate(307.923,458)"
+       id="path28" />
+    <text
+       fill="#000000"
+       fill-opacity="0"
+       font-family="Arial, Arial_MSFontService, sans-serif"
+       font-size="3.63281px"
+       y="-12.9932"
+       id="text29">෡</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(208.053,521)"
+       id="text30">Inter</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(252.906,521)"
+       id="text31">-</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(260.906,521)"
+       id="text32">Force Reg:</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(233.4,550)"
+       id="text33">𝒉</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="17.52px"
+       transform="translate(248.566,555)"
+       id="text34">𝒓</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(265.56,550)"
+       id="text35">=</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(286.893,550)"
+       id="text36" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(295.56,550)"
+       id="text37">𝒉</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="17.52px"
+       transform="translate(310.726,555)"
+       id="text38">𝒅𝒆𝒔</text>
+    <path
+       d="m 207.5,180 c 0,-10.217 8.283,-18.5 18.5,-18.5 h 113 c 10.217,0 18.5,8.283 18.5,18.5 v 74 c 0,10.217 -8.283,18.5 -18.5,18.5 H 226 c -10.217,0 -18.5,-8.283 -18.5,-18.5 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#f6e5dc"
+       fill-rule="evenodd"
+       id="path38" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(263.267,194)"
+       id="text39">Task</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(237.093,223)"
+       id="text40">Reference</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(249.76,252)"
+       id="text41">Builder</text>
+    <path
+       d="m 176.5,217 h 22.78 v 3 H 176.5 Z m 21.28,-3 9,4.5 -9,4.5 z"
+       fill="#7030a0"
+       id="path41" />
+    <path
+       d="m 0,-1.5 h 62.3049 v 77.8199 h -3 V 0 l 1.5,1.5 H 0 Z m 65.3049,76.3198 -4.5,9 -4.5,-9 z"
+       fill="#7030a0"
+       transform="matrix(0,1,1,0,92.5,473.5)"
+       id="path42" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(909.42,517)"
+       id="text42">Momentum</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1021.42,517)"
+       id="text43">-</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(940.086,546)"
+       id="text44">Based</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(925.42,575)"
+       id="text45">Observer</text>
+    <path
+       d="M 0.00883585,-1.49997 490.848,1.3914 490.831,4.39135 -0.00883585,1.49997 Z M 489.364,-1.6174 l 8.973,4.55294 -9.026,4.4469 z"
+       fill="#7030a0"
+       transform="matrix(-1,0,0,1,884.837,534.5)"
+       id="path45" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(849.9,523)"
+       id="text46">𝒉</text>
+    <path
+       d="m 7.37109,-16.1719 5.95311,2.8946 -0.3398,0.7382 -6.26956,-2.1211 H 6.58594 L 0.328125,-12.5391 0,-13.2773 5.80078,-16.1719 Z"
+       transform="translate(850.82,518)"
+       id="path46" />
+    <text
+       fill="#000000"
+       fill-opacity="0"
+       font-family="Arial, Arial_MSFontService, sans-serif"
+       font-size="3.63281px"
+       y="-12.9932"
+       id="text47">෡</text>
+    <text
+       fill="#3b7d23"
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(962.265,482)"
+       id="text48">25 Hz</text>
+    <path
+       d="m 357.5,215 h 121.02 v 3 H 357.5 Z m 119.52,-3 9,4.5 -9,4.5 z"
+       fill="#7030a0"
+       id="path48" />
+    <path
+       d="M 1.5,-2.72196e-6 1.50009,50.3555 h -3 L -1.5,2.72196e-6 Z M 4.50009,48.8555 l -4.499985013,9 -4.500014987,-9 z"
+       fill="#7030a0"
+       transform="matrix(1,0,0,-1,282.5,330.356)"
+       id="path49" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(366.224,184)"
+       id="text49">𝒓</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(383.651,184)"
+       id="text50">=</text>
+    <path
+       d="m 436.953,151.342 h 5.354 v 53.844 h -5.354 v -1 h 3.323 v -51.844 h -3.323 z m -29.011,0 h 5.354 v 1 h -3.323 v 51.844 h 3.323 v 1 h -5.354 z"
+       fill-rule="evenodd"
+       id="path50" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(414.097,168)"
+       id="text51">𝒒</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(426.931,173)"
+       id="text52">𝒓</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(413.764,199)"
+       id="text53">𝒉</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(427.264,203)"
+       id="text54">𝒓</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="700"
+       font-size="24px"
+       transform="translate(476.88,644)"
+       id="text55">Component 2:</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(628.88,644)"
+       id="text56">Force</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(683.547,644)"
+       id="text57">-</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(691.547,644)"
+       id="text58">Regulated</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(448.547,673)"
+       id="text59">Explicit Reference Governor (F</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(753.213,673)"
+       id="text60">-</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(761.213,673)"
+       id="text61">ERG)</text>
+    <path
+       d="m 486.5,171.988 c 0,-6.345 5.143,-11.488 11.488,-11.488 h 127.024 c 6.345,0 11.488,5.143 11.488,11.488 v 89.024 c 0,6.345 -5.143,11.488 -11.488,11.488 H 497.988 c -6.345,0 -11.488,-5.143 -11.488,-11.488 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d8e9f3"
+       fill-rule="evenodd"
+       id="path61" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(507.727,195)"
+       id="text62">Navigation</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(536.393,224)"
+       id="text63">Field</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(525.56,253)"
+       id="text64">𝝆</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(540.393,253)"
+       id="text65">(</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(550.393,253)"
+       id="text66">𝒗</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(564.727,253)"
+       id="text67">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(573.727,253)"
+       id="text68">𝒓</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(586.56,253)"
+       id="text69">)</text>
+    <path
+       d="m 684.5,218.5 c 0,-11.046 9.85,-20 22,-20 12.15,0 22,8.954 22,20 0,11.046 -9.85,20 -22,20 -12.15,0 -22,-8.954 -22,-20 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       id="path69" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="32px"
+       transform="translate(694.823,228)"
+       id="text70">×</text>
+    <path
+       d="m 636.5,217 h 39.8 v 3 h -39.8 z m 38.3,-3 9,4.5 -9,4.5 z"
+       fill="#7030a0"
+       id="path70" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(651.847,205)"
+       id="text71">𝝆</text>
+    <path
+       d="m 492.5,307.835 c 0,-11.783 9.552,-21.335 21.335,-21.335 h 237.33 c 11.783,0 21.335,9.552 21.335,21.335 v 165.33 c 0,11.783 -9.552,21.335 -21.335,21.335 h -237.33 c -11.783,0 -21.335,-9.552 -21.335,-21.335 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d8e9f3"
+       fill-rule="evenodd"
+       id="path71" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(516.013,315)"
+       id="text72">Dynamic Safety Margin</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(565.373,348)"
+       id="text73">Δ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(581.207,348)"
+       id="text74">(</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(592.207,348)"
+       id="text75">𝒒</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(608.373,348)"
+       id="text76">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(618.32,348)"
+       id="text77">𝒒</text>
+    <path
+       d="m -3.75,-15.0391 c -0.41667,0 -0.76389,-0.1454 -1.04167,-0.4362 -0.27777,-0.2908 -0.41666,-0.6575 -0.41666,-1.1002 0,-0.4427 0.13889,-0.8095 0.41666,-1.1003 0.27778,-0.2908 0.625,-0.4362 1.04167,-0.4362 0.40799,0 0.75087,0.1454 1.02865,0.4362 0.27777,0.2908 0.41666,0.6576 0.41666,1.1003 0,0.4427 -0.13889,0.8094 -0.41666,1.1002 -0.27778,0.2908 -0.62066,0.4362 -1.02865,0.4362 z"
+       transform="translate(630.147,348)"
+       id="path77" />
+    <text
+       fill="#000000"
+       fill-opacity="0"
+       font-family="Arial, Arial_MSFontService, sans-serif"
+       font-size="3.07292px"
+       x="-5.2083302"
+       y="-15.4232"
+       id="text78">ሶ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(634.487,348)"
+       id="text79">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(644.433,348)"
+       id="text80">𝒉</text>
+    <path
+       d="m 8.1901,-17.9688 6.6146,3.2162 -0.3776,0.8203 -6.96616,-2.3568 H 7.31771 L 0.364583,-13.9323 0,-14.7526 6.44531,-17.9688 Z"
+       transform="translate(645.447,342)"
+       id="path80" />
+    <text
+       fill="#000000"
+       fill-opacity="0"
+       font-family="Arial, Arial_MSFontService, sans-serif"
+       font-size="4.03646px"
+       y="-14.4368"
+       id="text81">෡</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(661.267,348)"
+       id="text82">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(671.213,348)"
+       id="text83">𝒗</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(687.213,348)"
+       id="text84">)</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(712.933,269)"
+       id="text85">𝚫</text>
+    <path
+       d="M 1.5,-3.32732e-6 1.50009,39.8294 h -3 L -1.5,3.32732e-6 Z M 4.50008,38.3294 1.04987e-4,47.3294 -4.49992,38.3295 Z"
+       fill="#7030a0"
+       transform="matrix(1,0,0,-1,707.5,285.829)"
+       id="path85" />
+    <path
+       d="M 1.5,-3.7445e-6 1.50009,34.5565 h -3 L -1.5,3.7445e-6 Z M 4.50008,33.0565 l -4.499975013,9 -4.500024987,-9 z"
+       fill="#7030a0"
+       transform="matrix(1,0,0,-1,632.5,536.557)"
+       id="path86" />
+    <path
+       d="m 503.5,371.141 c 0,-3.115 2.526,-5.641 5.641,-5.641 h 113.718 c 3.115,0 5.641,2.526 5.641,5.641 v 43.718 c 0,3.115 -2.526,5.641 -5.641,5.641 H 509.141 c -3.115,0 -5.641,-2.526 -5.641,-5.641 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d8e9f3"
+       fill-rule="evenodd"
+       id="path87" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(526.51,389)"
+       id="text87">Predictor</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(537.843,414)"
+       id="text88">Model</text>
+    <path
+       d="m 637.5,371.141 c 0,-3.115 2.526,-5.641 5.641,-5.641 h 114.718 c 3.115,0 5.641,2.526 5.641,5.641 v 43.718 c 0,3.115 -2.526,5.641 -5.641,5.641 H 643.141 c -3.115,0 -5.641,-2.526 -5.641,-5.641 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d8e9f3"
+       fill-rule="evenodd"
+       id="path88" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(678.671,386)"
+       id="text89">Tube</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(644.958,411)"
+       id="text90">Construction</text>
+    <path
+       d="m 503.5,436.039 c 0,-3.059 2.48,-5.539 5.539,-5.539 h 248.922 c 3.059,0 5.539,2.48 5.539,5.539 v 42.922 c 0,3.059 -2.48,5.539 -5.539,5.539 H 509.039 c -3.059,0 -5.539,-2.48 -5.539,-5.539 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d8e9f3"
+       fill-rule="evenodd"
+       id="path90" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(555.594,450)"
+       id="text91">Constraint Margins:</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(542.66,475)"
+       id="text92">Δ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(555.327,479)"
+       id="text93">𝑞</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(566.02,475)"
+       id="text94">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(572.127,475)"
+       id="text95" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(576.794,475)"
+       id="text96">Δ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(589.46,479)"
+       id="text97">𝑞</text>
+    <path
+       d="m -2.19,-8.78281 c -0.24333,0 -0.44611,-0.08492 -0.60833,-0.25474 -0.16223,-0.16983 -0.24334,-0.38401 -0.24334,-0.64255 0,-0.25855 0.08111,-0.4727 0.24334,-0.6426 0.16222,-0.1698 0.365,-0.2547 0.60833,-0.2547 0.23826,0 0.43851,0.0849 0.60073,0.2547 0.16222,0.1699 0.24333,0.38405 0.24333,0.6426 0,0.25854 -0.08111,0.47272 -0.24333,0.64255 -0.16222,0.16982 -0.36247,0.25474 -0.60073,0.25474 z"
+       transform="translate(597.167,479)"
+       id="path97" />
+    <text
+       fill="#000000"
+       fill-opacity="0"
+       font-family="Arial, Arial_MSFontService, sans-serif"
+       font-size="1.79458px"
+       x="-3.0416701"
+       y="-9.0071402"
+       id="text98">ሶ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(601.934,475)"
+       id="text99">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(608.04,475)"
+       id="text100" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(612.707,475)"
+       id="text101">Δ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(625.374,479)"
+       id="text102">𝜏</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(636.207,475)"
+       id="text103">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(642.314,475)"
+       id="text104" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(646.98,475)"
+       id="text105">Δ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(659.647,479)"
+       id="text106">𝑐</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(670.64,475)"
+       id="text107">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(676.747,475)"
+       id="text108" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(681.414,475)"
+       id="text109">Δ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(694.08,479)"
+       id="text110">ℎ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(706.807,475)"
+       id="text111">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(711.14,475)"
+       id="text112" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(715.807,475)"
+       id="text113">Δ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(728.474,479)"
+       id="text114">𝐸</text>
+    <text
+       fill="#3b7d23"
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(735.08,134)"
+       id="text115">100 Hz</text>
+    <path
+       d="m 769.5,199.398 c 0,-2.153 1.745,-3.898 3.898,-3.898 h 30.204 c 2.153,0 3.898,1.745 3.898,3.898 v 36.204 c 0,2.153 -1.745,3.898 -3.898,3.898 h -30.204 c -2.153,0 -3.898,-1.745 -3.898,-3.898 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d8e9f3"
+       fill-rule="evenodd"
+       id="path115" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="32px"
+       transform="translate(780.04,228)"
+       id="text116">∫</text>
+    <path
+       d="m 807.502,216 161.454,0.244 -0.005,3 L 807.498,219 Z m 159.958,-2.758 8.993,4.513 -9.006,4.487 z"
+       fill="#7030a0"
+       id="path116" />
+    <path
+       d="m 728.5,217 h 33.94 v 3 H 728.5 Z m 32.44,-3 9,4.5 -9,4.5 z"
+       fill="#7030a0"
+       id="path117" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(738.994,208)"
+       id="text117">𝒗</text>
+    <path
+       d="m -3.375,-13.5352 c -0.375,0 -0.6875,-0.1308 -0.9375,-0.3925 -0.25,-0.2618 -0.375,-0.5918 -0.375,-0.9903 0,-0.3984 0.125,-0.7285 0.375,-0.9902 0.25,-0.2617 0.5625,-0.3926 0.9375,-0.3926 0.36719,0 0.67578,0.1309 0.92578,0.3926 0.25,0.2617 0.375,0.5918 0.375,0.9902 0,0.3985 -0.125,0.7285 -0.375,0.9903 -0.25,0.2617 -0.55859,0.3925 -0.92578,0.3925 z"
+       transform="translate(749.534,208)"
+       id="path118" />
+    <text
+       fill="#000000"
+       fill-opacity="0"
+       font-family="Arial, Arial_MSFontService, sans-serif"
+       font-size="2.76562px"
+       x="-4.6875"
+       y="-13.8809"
+       id="text118">ሶ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(844.771,184)"
+       id="text119">𝒗</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(863.531,184)"
+       id="text120">=</text>
+    <path
+       d="m 917.833,151.342 h 5.354 v 53.844 h -5.354 v -1 h 3.323 v -51.844 h -3.323 z m -30.011,0 h 5.354 v 1 h -3.323 v 51.844 h 3.323 v 1 h -5.354 z"
+       fill-rule="evenodd"
+       id="path120" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(893.977,168)"
+       id="text121">𝒒</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(906.811,173)"
+       id="text122">𝒗</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(893.644,199)"
+       id="text123">𝒉</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(907.144,203)"
+       id="text124">𝒗</text>
+    <path
+       d="m 823.097,216.5 v 152.918 l -44.097,0.015 -10e-4,-3 42.597,-0.014 -1.499,1.5 V 216.5 Z m -42.554,155.918 -9.043,-4.413 8.956,-4.586 z"
+       fill="#7030a0"
+       id="path124" />
+    <path
+       d="M 0,0 1.04987e-4,74.3036"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="none"
+       fill-rule="evenodd"
+       transform="matrix(1,0,0,-1,821.5,216.804)"
+       id="path125" />
+    <path
+       d="M 0,-1.5 H 357.149 V 48.0327 H 342.8 v -3 h 12.849 l -1.5,1.5 V 0 l 1.5,1.5 H 0 Z m 344.3,52.5327 -9,-4.5 9,-4.5 z"
+       fill="#7030a0"
+       transform="matrix(-1,0,0,1,821.8,144.5)"
+       id="path126" />
+    <text
+       fill="#3b7d23"
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="26.6667px"
+       transform="translate(1170.25,131)"
+       id="text126">1 kHz</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="700"
+       font-size="24px"
+       transform="translate(897.842,644)"
+       id="text127">Component 3:</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1049.84,644)"
+       id="text128">Pre</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1081.84,644)"
+       id="text129">-</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1089.84,644)"
+       id="text130">Stabilized Robot,</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(926.989,673)"
+       id="text131">Observer, and Interaction Loop</text>
+    <path
+       d="m 976.5,160.373 c 0,-8.214 6.659,-14.873 14.873,-14.873 h 221.257 c 8.21,0 14.87,6.659 14.87,14.873 v 115.255 c 0,8.213 -6.66,14.872 -14.87,14.872 H 991.373 c -8.214,0 -14.873,-6.659 -14.873,-14.872 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d6dae7"
+       fill-rule="evenodd"
+       id="path131" />
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1033.61,184)"
+       id="text132">Pre</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1065.61,184)"
+       id="text133">-</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1073.61,184)"
+       id="text134">Stabilizing</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1056.28,213)"
+       id="text135">Controller</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(989.767,241)"
+       id="text136">𝝉</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1006.53,241)"
+       id="text137">=</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1028.45,241)"
+       id="text138">−</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1044.45,241)"
+       id="text139">𝑲</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(1060.79,245)"
+       id="text140">𝑝</text>
+    <path
+       d="m 1142.59,224.821 c 2.03,0.535 3.59,1.689 4.67,3.464 1.09,1.774 1.63,3.914 1.63,6.421 0,2.514 -0.54,4.655 -1.62,6.422 -1.09,1.768 -2.64,2.919 -4.68,3.453 l -0.25,-0.802 c 1.6,-0.534 2.8,-1.59 3.58,-3.166 0.78,-1.577 1.17,-3.58 1.17,-6.011 0,-2.347 -0.39,-4.297 -1.17,-5.849 -0.77,-1.552 -1.98,-2.595 -3.61,-3.13 z m -62.72,0 0.28,0.802 c -1.62,0.535 -2.83,1.578 -3.61,3.13 -0.78,1.552 -1.17,3.502 -1.17,5.849 0,2.431 0.39,4.434 1.17,6.011 0.78,1.576 1.98,2.632 3.58,3.166 l -0.25,0.802 c -2.03,-0.534 -3.59,-1.685 -4.68,-3.453 -1.08,-1.767 -1.62,-3.908 -1.62,-6.422 0,-2.507 0.54,-4.647 1.63,-6.421 1.09,-1.775 2.64,-2.929 4.67,-3.464 z"
+       fill-rule="evenodd"
+       id="path140" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1080.55,241)"
+       id="text141">𝒒</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1098.12,241)"
+       id="text142">−</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1118.86,241)"
+       id="text143">𝒒</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(1131.69,245)"
+       id="text144">𝒗</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1155.51,241)"
+       id="text145">−</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1176.25,241)"
+       id="text146">𝑲</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(1192.58,245)"
+       id="text147">𝑑</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1203.96,241)"
+       id="text148">𝒒</text>
+    <path
+       d="m -3,-12.0312 c -0.33333,0 -0.61111,-0.1164 -0.83333,-0.349 -0.22223,-0.2326 -0.33334,-0.526 -0.33334,-0.8802 0,-0.3542 0.11111,-0.6476 0.33334,-0.8802 0.22222,-0.2327 0.5,-0.349 0.83333,-0.349 0.32639,0 0.60069,0.1163 0.82292,0.349 0.22222,0.2326 0.33333,0.526 0.33333,0.8802 0,0.3542 -0.11111,0.6476 -0.33333,0.8802 -0.22223,0.2326 -0.49653,0.349 -0.82292,0.349 z"
+       transform="translate(1213.37,240)"
+       id="path148" />
+    <text
+       fill="#000000"
+       fill-opacity="0"
+       font-family="Arial, Arial_MSFontService, sans-serif"
+       font-size="2.45833px"
+       x="-4.1666698"
+       y="-12.3385"
+       id="text149">ሶ</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1036.05,270)"
+       id="text150">+</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1052.05,270)"
+       id="text151">𝒈</text>
+    <path
+       d="m 1088.91,253.821 c 2.03,0.535 3.59,1.689 4.67,3.464 1.09,1.774 1.63,3.914 1.63,6.421 0,2.514 -0.54,4.655 -1.62,6.422 -1.09,1.768 -2.64,2.919 -4.68,3.453 l -0.25,-0.802 c 1.6,-0.534 2.8,-1.59 3.58,-3.166 0.78,-1.577 1.17,-3.58 1.17,-6.011 0,-2.347 -0.39,-4.297 -1.17,-5.849 -0.77,-1.552 -1.98,-2.595 -3.61,-3.13 z m -14.19,0 0.29,0.802 c -1.63,0.535 -2.83,1.578 -3.61,3.13 -0.79,1.552 -1.18,3.502 -1.18,5.849 0,2.431 0.39,4.434 1.18,6.011 0.78,1.576 1.97,2.632 3.57,3.166 l -0.25,0.802 c -2.03,-0.534 -3.59,-1.685 -4.67,-3.453 -1.09,-1.767 -1.63,-3.908 -1.63,-6.422 0,-2.507 0.55,-4.647 1.63,-6.421 1.09,-1.775 2.65,-2.929 4.67,-3.464 z"
+       fill-rule="evenodd"
+       id="path151" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1075.4,270)"
+       id="text152">𝒒</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1101.83,270)"
+       id="text153">−</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1120.19,270)"
+       id="text154" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1127.23,270)"
+       id="text155">𝑱</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(1136.23,262)"
+       id="text156">𝑻</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(1146.79,270)"
+       id="text157">𝒉</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="15.5733px"
+       transform="translate(1160.29,274)"
+       id="text158">𝒗</text>
+    <path
+       d="m 1021.5,364.09 c 0,-4.192 3.4,-7.59 7.59,-7.59 h 146.82 c 4.19,0 7.59,3.398 7.59,7.59 v 58.82 c 0,4.192 -3.4,7.59 -7.59,7.59 h -146.82 c -4.19,0 -7.59,-3.398 -7.59,-7.59 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d6dae7"
+       fill-rule="evenodd"
+       id="path158" />
+    <path
+       d="m 1103,289.983 0.49,56.792 -4,0.035 -0.49,-56.793 z m 4.47,54.758 -5.9,12.051 -6.1,-11.948 z"
+       fill="#7030a0"
+       id="path159" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1119.43,334)"
+       id="text159">𝝉</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1043.46,399)"
+       id="text160">Manipulator</text>
+    <path
+       d="m 1091.5,498.065 c 0,-5.835 4.73,-10.565 10.56,-10.565 h 140.88 c 5.83,0 10.56,4.73 10.56,10.565 v 81.87 c 0,5.835 -4.73,10.565 -10.56,10.565 h -140.88 c -5.83,0 -10.56,-4.73 -10.56,-10.565 z"
+       stroke="#7030a0"
+       stroke-width="3"
+       stroke-miterlimit="8"
+       fill="#d6dae7"
+       fill-rule="evenodd"
+       id="path160" />
+    <path
+       d="m 0,-1.5 h 97.4696 v 36.7228 h -3 V 0 l 1.5,1.5 H 0 Z m 100.47,35.2228 -4.5004,9 -4.5,-9 z"
+       fill="#7030a0"
+       transform="matrix(0,-1,-1,0,1227.22,487.47)"
+       id="path161" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1201.26,373)"
+       id="text161">𝒉</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="17.52px"
+       transform="translate(1216.42,378)"
+       id="text162">𝒆𝒙𝒕</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1109.3,522)"
+       id="text163">Environment</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1131.3,551)"
+       id="text164">External</text>
+    <text
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1119.97,580)"
+       id="text165">Interaction</text>
+    <path
+       d="M 6.33503e-7,-1.5 241.086,-1.4999 v 3 L -6.33503e-7,1.5 Z M 239.587,-4.4999 l 9,4.500004987 -9,4.499995013 z"
+       fill="#7030a0"
+       transform="matrix(-1,0,0,1,1021.09,383.5)"
+       id="path165" />
+    <path
+       d="M 6.33503e-7,-1.5 241.086,-1.4999 v 3 L -6.33503e-7,1.5 Z M 239.587,-4.4999 l 9,4.500004987 -9,4.499995013 z"
+       fill="#7030a0"
+       transform="matrix(-1,0,0,1,1020.09,402.5)"
+       id="path166" />
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(839.377,374)"
+       id="text166">𝒒</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(852.21,374)"
+       id="text167">,</text>
+    <text
+       font-family="'Cambria Math', 'Cambria Math_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="21.3333px"
+       transform="translate(860.097,374)"
+       id="text168">𝒒</text>
+    <path
+       d="m -3,-12.0312 c -0.33333,0 -0.61111,-0.1164 -0.83333,-0.349 -0.22223,-0.2326 -0.33334,-0.526 -0.33334,-0.8802 0,-0.3542 0.11111,-0.6476 0.33334,-0.8802 0.22222,-0.2327 0.5,-0.349 0.83333,-0.349 0.32639,0 0.60069,0.1163 0.82292,0.349 0.22222,0.2326 0.33333,0.526 0.33333,0.8802 0,0.3542 -0.11111,0.6476 -0.33333,0.8802 -0.22223,0.2326 -0.49653,0.349 -0.82292,0.349 z"
+       transform="translate(869.51,374)"
+       id="path168" />
+    <text
+       fill="#000000"
+       fill-opacity="0"
+       font-family="Arial, Arial_MSFontService, sans-serif"
+       font-size="2.45833px"
+       x="-4.1666698"
+       y="-12.3385"
+       id="text169">ሶ</text>
+    <path
+       d="M 940,402.138 V 263.322 l 29.646,-0.056 0.006,3 -28.149,0.053 1.497,-1.5 v 137.319 z m 27.99,-141.816 9.154,4.178 -8.834,4.816 z"
+       fill="#7030a0"
+       id="path169" />
+    <path
+       d="M 0,-1.5 H 36.9162 V 3.14961e-4 L 35.4162,-1.49969 h 27.9161 v 3 H 33.9162 V 0 l 1.5,1.5 H 0 Z m 61.8323,-2.99968 9,4.499994961 -9,4.499995039 z"
+       fill="#7030a0"
+       transform="matrix(0,1,1,0,941.5,386.5)"
+       id="path170" />
+    <path
+       d="m 997.316,457.73 -4.378,-4.103 1.367,-1.459 4.379,4.102 z m -5.837,-5.47 -4.379,-4.103 1.368,-1.459 4.378,4.102 z m -5.832,-5.588 -4.038,-4.438 1.479,-1.346 4.038,4.438 z m -5.325,-6.089 -3.564,-4.751 -0.091,-0.159 1.734,-0.996 0.061,0.106 -0.067,-0.102 3.527,4.702 z m -4.651,-6.644 -2.813,-4.9 -0.182,-0.458 1.858,-0.74 0.156,0.392 -0.062,-0.128 2.777,4.838 z m -3.735,-7.216 -2.121,-5.331 -0.094,-0.403 1.948,-0.452 0.077,0.33 -0.045,-0.144 2.093,5.26 z m -2.667,-7.682 -1.357,-5.845 1.949,-0.452 1.356,5.845 z m -1.6,-7.974 -0.489,-5.98 1.993,-0.163 0.49,5.98 z m -0.652,-7.973 -0.014,-0.161 0.19,-5.654 0.039,-0.366 1.989,0.21 -0.035,0.331 0.005,-0.072 -0.187,5.561 -0.002,-0.116 0.008,0.104 z m 0.426,-8.17 0.423,-3.996 0.316,-2.008 1.975,0.311 -0.312,1.983 0.007,-0.05 -0.42,3.97 z m 1.05,-7.98 0.466,-2.961 0.583,-2.983 1.963,0.384 -0.58,2.964 0.006,-0.036 -0.463,2.943 z m 1.433,-7.907 0.487,-2.484 0.768,-3.411 1.951,0.439 -0.765,3.397 0.006,-0.027 -0.484,2.471 z m 1.694,-7.846 0.55,-2.439 0.849,-3.418 1.941,0.482 -0.847,3.407 0.005,-0.021 -0.546,2.428 z m 1.881,-7.798 0.67,-2.7 0.857,-3.127 1.929,0.529 -0.854,3.115 0.006,-0.024 -0.667,2.689 z m 2.056,-7.756 1.586,-5.787 1.929,0.529 -1.586,5.787 z m 2.115,-7.715 0.998,-3.64 0.641,-2.154 1.917,0.57 -0.638,2.144 0.006,-0.021 -0.995,3.629 z m 2.21,-7.711 1.711,-5.751 1.917,0.571 -1.711,5.75 z m 2.282,-7.668 1.28,-4.303 0.449,-1.453 1.911,0.59 -0.447,1.449 0.003,-0.01 -1.279,4.298 z m 2.32,-7.667 1.305,-4.227 0.472,-1.507 1.909,0.597 -0.472,1.506 10e-4,-0.004 -1.305,4.225 z m 2.375,-7.643 1.167,-3.728 0.629,-1.998 1.908,0.6 -0.628,1.996 -1.168,3.728 z m 2.396,-7.634 0.843,-2.678 0.953,-3.046 1.909,0.598 -0.954,3.048 -0.843,2.678 z m 2.393,-7.632 0.298,-0.951 -0.002,0.006 1.466,-4.785 1.912,0.586 -1.467,4.787 -0.298,0.954 z m 2.323,-7.635 0.207,-0.711 1.92,0.56 -0.207,0.711 z m -6.242,5.216 7.965,-7.552 2.653,10.65 c 0.134,0.536 -0.193,1.079 -0.728,1.212 -0.536,0.134 -1.079,-0.193 -1.213,-0.729 l -2.238,-8.987 1.658,0.484 -6.721,6.373 c -0.401,0.38 -1.033,0.363 -1.413,-0.038 -0.38,-0.401 -0.364,-1.033 0.037,-1.413 z"
+       fill="#7030a0"
+       id="path171" />
+    <text
+       fill="#7030a0"
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="14.6667px"
+       transform="translate(1012.08,310)"
+       id="text171">baseline</text>
+    <text
+       fill="#7030a0"
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="14.6667px"
+       transform="translate(990.58,328)"
+       id="text172">without F</text>
+    <text
+       fill="#7030a0"
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="14.6667px"
+       transform="translate(1047.08,328)"
+       id="text173">-</text>
+    <text
+       fill="#7030a0"
+       font-family="'Times New Roman', 'Times New Roman_MSFontService', sans-serif"
+       font-weight="400"
+       font-size="14.6667px"
+       transform="translate(1051.91,328)"
+       id="text174">ERG</text>
+    <path
+       d="m 1100.67,342.5 v -2.987 l 1.5,1.5 h -90.67 l 1.5,-1.5 v 110.848 h -3 V 338.013 h 93.67 v 4.487 z m -84.67,106.361 -4.5,9 -4.5,-9 z"
+       fill="#7030a0"
+       id="path174" />
+  </g>
+</svg>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Force-Regulated Explicit Reference Governors for Contact-rich Manipulation | F-ERG</title>
+  <meta name="description" content="Project page for F-ERG, a lightweight reference-governor framework for constrained manipulator motion and interaction-force regulation under external forces.">
+  <meta name="keywords" content="robotics, explicit reference governor, force regulation, robot manipulator, interaction control, collision avoidance, dynamic safety margin, momentum observer">
+  <meta property="og:title" content="Force-Regulated Explicit Reference Governors for Contact-rich Manipulation">
+  <meta property="og:description" content="A lightweight framework for constrained manipulator motion and interaction-force regulation.">
+  <meta property="og:image" content="assets/images/graphical-abstract.webp">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Force-Regulated Explicit Reference Governors for Contact-rich Manipulation">
+  <meta name="twitter:description" content="Project page for constrained manipulator motion and interaction-force regulation.">
+  <meta name="twitter:image" content="assets/images/graphical-abstract.webp">
+  <!-- TODO: Replace with the final public project-page URL. -->
+  <link rel="canonical" href="https://USERNAME.github.io/f-erg-project/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="F-ERG home"><span>F</span>-ERG</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Toggle navigation</span><span aria-hidden="true">Menu</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#framework">Proposed Framework</a><a href="#results">Results</a><a href="#video">Video</a><a href="#publication">Publication</a><a href="#citation">Citation</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <header class="hero-copy">
+            <p class="eyebrow">Research Project</p>
+            <h1>Force-Regulated Explicit Reference Governors <span>for Contact-rich Manipulation</span></h1>
+            <p class="lead">A lightweight safety framework that jointly governs manipulator motion and interaction wrench while accounting for state, actuation, force, and geometric constraints under external interaction.</p>
+            <div class="hero-actions" aria-label="Project resources">
+              <a class="button" href="#">Paper <span class="status">Coming soon</span></a>
+              <a class="button secondary" href="#">Supplement <span class="status">Coming soon</span></a>
+              <a class="button text-button" href="#citation">BibTeX</a>
+            </div>
+          </header>
+          <figure class="hero-video" id="video">
+            <!-- TODO: Replace with the final full paper video and poster. -->
+            <video controls muted playsinline preload="none" poster="assets/images/full-video-poster-placeholder.png"><source src="assets/videos/full-paper-video.mp4" type="video/mp4">Your browser does not support the video element.</video>
+            <figcaption><strong>Full paper video.</strong> An overview of the framework, simulations, and real-robot evaluations.</figcaption>
+          </figure>
+        </div>
+        <div class="paper-meta">
+          <div class="authors" aria-label="Authors">
+            <div class="author-row"><span>Mehran Raisi Hatmabadi</span><span>Mohayad Omer</span><span>Joseph Denorme</span><span>Kelly Merckaert</span></div>
+            <div class="author-row"><span>Bryan Convens</span><span>Ann Nowé</span><span>Bram Vanderborght</span></div>
+          </div>
+          <p class="affiliations">Robotics &amp; Multibody Mechanics Research Group · AI Lab · Vrije Universiteit Brussel</p>
+        </div>
+        <figure class="hero-figure">
+          <!-- TODO: Replace with final graphical abstract. -->
+          <img src="assets/images/graphical-abstract.webp" alt="F-ERG graphical abstract showing the framework flow">
+          <figcaption>F-ERG combines wrench estimation, governed motion–wrench references, a Dynamic Safety Margin, and tube-tightened geometric constraints.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="framework">
+      <div class="container">
+        <p class="eyebrow">Architecture</p><h2>Proposed Framework</h2>
+        <p class="section-intro">The proposed framework comprises the same three connected components shown in the diagram below.</p>
+        <figure class="media-frame">
+          <img loading="lazy" src="assets/images/framework.svg" alt="F-ERG control framework diagram">
+          <figcaption>F-ERG architecture. Signals move from the requested task through the reference governor to the pre-stabilized manipulator, with wrench estimates returned through the interaction loop.</figcaption>
+        </figure>
+        <div class="framework-flow">
+          <article class="framework-step step-task">
+            <p class="step-label"><span>01</span> Component 1</p>
+            <h3>Task Reference Builder</h3>
+            <p>Combines the desired joint reference and interaction command into the motion–wrench request supplied to F-ERG.</p>
+            <ul class="mode-list">
+              <li><strong>External-force compensation</strong><span>Uses the estimated external wrench in the compensation channel.</span></li>
+              <li><strong>Interaction-force regulation</strong><span>Uses the desired interaction wrench as the governed request.</span></li>
+            </ul>
+          </article>
+          <article class="framework-step step-governor">
+            <p class="step-label"><span>02</span> Component 2</p>
+            <h3>Force-Regulated Explicit Reference Governor (F-ERG)</h3>
+            <p>The navigation field evolves the governed motion–wrench reference only while the Dynamic Safety Margin indicates admissibility.</p>
+            <p class="step-detail">Prediction model · Constraint margins · Tube construction</p>
+          </article>
+          <article class="framework-step step-loop">
+            <p class="step-label"><span>03</span> Component 3</p>
+            <h3>Pre-Stabilized Robot, Observer, and Interaction Loop</h3>
+            <p>The pre-stabilizing controller drives the manipulator, while the momentum-based observer estimates the external wrench returned to the reference builder and governor.</p>
+            <p class="step-detail">Controller · Manipulator · Observer · Environment</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section results" id="results">
+      <div class="container">
+        <p class="eyebrow">Evaluation</p><h2>Simulation and Experimental Evaluation</h2>
+        <p class="section-intro">The framework is evaluated in five scenarios covering external disturbances, constrained force regulation, geometric tightening under sudden loading, and observer-based payload compensation.</p>
+        <nav class="scenario-index" aria-label="Scenario index">
+          <a href="#scenario-1"><b>01</b><span>Four-controller comparison</span></a><a href="#scenario-2"><b>02</b><span>Force regulation</span></a><a href="#scenario-3"><b>03</b><span>Clearance under loading</span></a><a href="#scenario-4"><b>04</b><span>Force requests</span></a><a href="#scenario-5"><b>05</b><span>Observer ablation</span></a>
+        </nav>
+
+        <!-- TODO: Replace scenario posters, videos, and result figures with final publication-approved media. -->
+        <article class="scenario simulation" id="scenario-1">
+          <header><p class="scenario-label">Simulation · Geometric-Constraint Comparison</p><h3>Scenario 1 — Four Controllers Near a Geometric Constraint</h3><p>The same disturbance scenario is shown for F-ERG tight, F-ERG nominal, PD-G, and MPC. The synchronized layout connects each controller’s robot motion with its corresponding minimum-distance evolution.</p></header>
+          <figure class="scenario-comparison-video">
+            <video controls muted playsinline preload="none" poster="assets/images/scenario-1-four-controller-poster.webp"><source src="assets/videos/scenario-1-four-controller-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video>
+            <figcaption>Standalone Scenario 1 comparison. The four controller views share a common timeline with the animated minimum-distance panel below.</figcaption>
+          </figure>
+          <div class="controller-key" aria-label="Controllers shown in Scenario 1">
+            <article><strong>F-ERG tight</strong><span>Tube-tightened formulation with an additional geometric deviation margin.</span></article>
+            <article><strong>F-ERG nominal</strong><span>Nominal formulation without the additional tube-tightening margin.</span></article>
+            <article><strong>PD-G</strong><span>PD-based comparison controller evaluated in the same simulated scenario.</span></article>
+            <article><strong>MPC</strong><span>Model predictive control comparison evaluated under the same conditions.</span></article>
+          </div>
+          <aside class="video-guide"><strong>How to read the video</strong><p>The upper two-by-two grid shows the four controller responses at the same instant. The lower panel tracks their minimum robot–obstacle distances, displays the prescribed safety threshold, and marks the current time so that motion and clearance can be interpreted together.</p></aside>
+          <aside class="observation"><strong>Main observation</strong><p>The synchronized presentation exposes how the realized robot motion and clearance evolve for each controller. In particular, it distinguishes the additional geometric margin used by F-ERG tight from the nominal F-ERG formulation while retaining PD-G and MPC as common-timeline comparisons.</p></aside>
+        </article>
+
+        <article class="scenario simulation" id="scenario-2">
+          <header><p class="scenario-label">Simulation · Interaction-Force Regulation</p><h3>Scenario 2 — F-ERG and PD Under an Inadmissible Force Request</h3><p>The two controllers execute the same contact task while the requested interaction force exceeds the prescribed admissible bound. Their robot responses are shown side by side, with the synchronized force evolution below.</p></header>
+          <figure class="scenario-comparison-video scenario-2-video">
+            <video controls muted playsinline preload="none" poster="assets/images/scenario-2-ferg-vs-pd-poster.webp"><source src="assets/videos/scenario-2-ferg-vs-pd-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video>
+            <figcaption>F-ERG and PD comparison with the corresponding interaction-force evolution on a shared timeline.</figcaption>
+          </figure>
+          <div class="controller-key controller-key-two" aria-label="Controllers shown in Scenario 2">
+            <article><strong>F-ERG</strong><span>Uses the Dynamic Safety Margin to restrict further evolution of the governed wrench reference as the admissible force boundary is approached.</span></article>
+            <article><strong>PD controller</strong><span>Tracks the requested task but does not include an explicit mechanism for imposing the prescribed interaction-force constraint.</span></article>
+          </div>
+          <aside class="video-guide"><strong>How to read the video</strong><p>The upper row compares the F-ERG and PD robot responses at the same instant. The lower force-evolution panel shows how each interaction force develops relative to the prescribed admissible bound.</p></aside>
+          <aside class="observation"><strong>Main observation</strong><p>F-ERG can stop progression of the governed force reference when the requested interaction force is inadmissible. A conventional PD controller cannot enforce this force constraint through tracking feedback alone because the bound is not represented explicitly in its control objective.</p></aside>
+        </article>
+
+        <div class="experiment-divider"><span>Real-robot evaluations</span></div>
+        <article class="scenario experiment" id="scenario-3">
+          <header><p class="scenario-label">Real Robot · External-Force Compensation</p><h3>Scenario 3 — Tightened and Nominal <span class="no-break">F-ERG</span> Under Sudden Loading</h3><p>The tightened and nominal formulations are evaluated during repeated application of a 2.5 kg payload near a rigid box. The synchronized video relates the robot motion to clearance, tracking, safety-margin, and force measurements.</p></header>
+          <figure class="scenario-comparison-video scenario-3-video">
+            <video controls muted playsinline preload="none" poster="assets/images/scenario-3-six-panel-poster.webp"><source src="assets/videos/scenario-3-six-panel-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video>
+            <figcaption>Six-panel real-robot comparison on a shared timeline. The upper row shows both experiments; the four signal panels compare F-ERG tightened and F-ERG nominal in every plot.</figcaption>
+          </figure>
+          <div class="scenario-reading">
+            <section><h4>Reading the comparison</h4><p>The upper row shows the two robot trials. Every plot below compares both formulations on the same timeline: <strong>green solid</strong> denotes F-ERG tightened and <strong>orange dotted</strong> denotes F-ERG nominal.</p></section>
+            <section><h4>Signals</h4><p>Effective clearance is the primary geometric measure. Joint error reports the tracking tradeoff, the DSM indicates admissibility, and external force identifies each loading event.</p></section>
+          </div>
+          <aside class="observation observation-critical"><strong>Key result</strong><p>Nominal F-ERG reaches zero effective clearance during loading and contacts the box. Tightened F-ERG retains positive clearance by reserving a deviation margin, at the cost of a larger joint-tracking error.</p></aside>
+        </article>
+
+        <article class="scenario experiment" id="scenario-4">
+          <header><p class="scenario-label">Real Robot · Interaction-Force Regulation</p><h3>Scenario 4 — Admissible and Inadmissible Force Requests</h3><p>F-ERG regulates contact with an independently instrumented PILZ force sensor. The synchronized comparison connects the robot response and measured force to the Dynamic Safety Margin that governs reference evolution.</p></header>
+          <figure class="scenario-comparison-video scenario-4-video">
+            <video controls muted playsinline preload="none" poster="assets/images/scenario-4-force-request-poster.webp"><source src="assets/videos/scenario-4-force-request-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video>
+            <figcaption>Admissible and inadmissible force-request experiments with synchronized force and Dynamic Safety Margin evolution.</figcaption>
+          </figure>
+          <div class="scenario-reading">
+            <section><h4>Admissible request</h4><p>The desired force remains below the limit. A positive DSM permits the governed reference to progress until the robot applies the requested force to the sensor.</p></section>
+            <section><h4>Inadmissible request</h4><p>The desired force lies above the limit. The DSM decreases to zero at the admissible boundary, stopping further reference evolution before the force constraint is violated.</p></section>
+          </div>
+          <aside class="observation observation-critical"><strong>Key result</strong><p>F-ERG permits feasible force commands to be reached while automatically restricting infeasible commands at the prescribed force limit.</p></aside>
+        </article>
+
+        <article class="scenario experiment" id="scenario-5">
+          <header><p class="scenario-label">Real Robot · Observer Ablation</p><h3>Scenario 5 — Payload Transport With and Without Wrench Estimation</h3><p>The same payload-transport task is performed with the momentum observer enabled and disabled. The synchronized comparison connects both robot trials to their Cartesian and joint-space tracking errors.</p></header>
+          <figure class="scenario-comparison-video scenario-5-video">
+            <video controls muted playsinline preload="none" poster="assets/images/scenario-5-observer-ablation-poster.webp"><source src="assets/videos/scenario-5-observer-ablation-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video>
+            <figcaption>Observer-enabled and observer-disabled payload-transport trials with Cartesian and joint-space error evolution on a shared timeline.</figcaption>
+          </figure>
+          <div class="scenario-reading">
+            <section><h4>Reading the comparison</h4><p>The upper row shows both robot trials. Each plot below compares the same configurations: <strong>green solid</strong> denotes observer enabled and <strong>orange dashed</strong> denotes observer disabled.</p></section>
+            <section><h4>Tracking measures</h4><p>Cartesian error reports end-effector tracking accuracy, while joint error captures the corresponding configuration-space deviation. The shaded interval identifies when the payload is held.</p></section>
+          </div>
+          <aside class="observation observation-critical"><strong>Key result</strong><p>Supplying the estimated payload wrench to the External-Force Compensation channel reduces the sustained Cartesian and joint-space tracking errors observed without compensation.</p></aside>
+          <p class="limitation"><strong>Scope note.</strong> This ablation evaluates the contribution of observer-based wrench compensation to tracking performance. It is not an independent validation of wrench-estimation accuracy and does not establish statistical significance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="publication">
+      <div class="container"><p class="eyebrow">Resources</p><h2>Publication</h2>
+        <div class="card-grid three publication-grid">
+          <article class="card"><h3>Paper</h3><p>Manuscript and publication information.</p><a class="button" href="#">View paper <span class="status">Coming soon</span></a></article>
+          <article class="card"><h3>Supplementary material</h3><p>Additional figures, experimental details, and supporting media.</p><a class="button" href="#">View supplement <span class="status">Coming soon</span></a></article>
+          <article class="card"><h3>Full-resolution media</h3><p>Full-resolution videos may be provided through a separate archival download.</p><a class="button" href="#">Download media <span class="status">Coming soon</span></a></article>
+        </div>
+        <aside class="availability"><div aria-hidden="true">i</div><section><h3>Research artifacts</h3><p>The paper, graphical material, and demonstration videos are provided through this project page. The controller implementation and experimental software are not publicly released.</p></section></aside>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="citation">
+      <div class="container citation-layout"><div><p class="eyebrow">Citation</p><h2>Cite this work</h2><p>Publication details will be updated when the final record becomes available.</p></div>
+        <div class="bibtex"><button id="copy-bibtex" type="button">Copy</button><pre id="bibtex-text"><code>@article{raisi_hatmabadi_ferg_2026,
+  title   = {Force-Regulated Explicit Reference Governors
+             for Contact-rich Manipulation},
+  author  = {Raisi Hatmabadi, Mehran and Omer, Mohayad and
+             Denorme, Joseph and Merckaert, Kelly and Convens, Bryan and
+             Nowé, Ann and Vanderborght, Bram},
+  journal = {[Journal]},
+  year    = {2026},
+  doi     = {[DOI]}
+}</code></pre><p class="copy-status" id="copy-status" role="status" aria-live="polite"></p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid"><div><a class="brand footer-brand" href="#top"><span>F</span>-ERG</a><p>Force-Regulated Explicit Reference Governors for Contact-rich Manipulation</p></div><div><h2>Affiliations</h2><p>Vrije Universiteit Brussel<br>Robotics &amp; Multibody Mechanics<br>AI Lab</p></div><div><h2>Contact</h2><p><a href="mailto:author@example.com">Author contact placeholder</a></p><div class="logo-placeholders" aria-label="Institutional logo placeholders"><span>R&amp;MM logo</span><span>AI Lab logo</span><span>VUB logo</span></div></div></div>
+    <div class="container footer-bottom"><p>© 2026 F-ERG authors. Website content accompanies the research publication. Implementation source code is not included in this repository.</p><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
