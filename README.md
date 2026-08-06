@@ -73,9 +73,9 @@ GitHub Pages is deployed by `.github/workflows/pages.yml`. In the GitHub reposit
 Settings → Pages → Build and deployment → Source: GitHub Actions
 ```
 
-The workflow runs on pushes to `main` and can also be started manually from the Actions tab. Its Pages polling timeout is 30 minutes to accommodate GitHub-side deployment queue delays.
+The workflow runs on pushes to `main` and can also be started manually from the Actions tab. It publishes a lightweight site artifact without duplicating the video files into GitHub Pages; deployed pages stream the repository videos through GitHub's range-capable raw-file endpoint.
 
-Update the canonical URL in `index.html` before publishing. The site uses only relative paths, so it works as a project page under a repository subdirectory.
+The canonical project URL is `https://mehranraisi.github.io/f-erg-paper/`.
 
 ## Confidentiality
 

@@ -8,9 +8,11 @@
   <meta name="keywords" content="robotics, explicit reference governor, force regulation, robot manipulator, interaction control, collision avoidance, dynamic safety margin, momentum observer">
   <meta property="og:title" content="Force-Regulated Explicit Reference Governors for Contact-rich Manipulation">
   <meta property="og:description" content="A reference-governor framework for constrained manipulator motion and interaction-force regulation.">
-  <meta property="og:image" content="assets/images/graphical-abstract.webp">
+  <meta property="og:url" content="https://mehranraisi.github.io/f-erg-paper/">
+  <meta property="og:image" content="https://mehranraisi.github.io/f-erg-paper/assets/images/graphical-abstract.webp">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mehranraisi.github.io/f-erg-paper/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
@@ -61,7 +63,7 @@
     <section class="hero-media page" id="paper-video" aria-labelledby="paper-video-title">
       <h2 class="sr-only" id="paper-video-title">Full paper video</h2>
       <figure class="paper-figure hero-video">
-        <video controls muted playsinline preload="metadata" poster="assets/images/full-video-poster-placeholder.png"><source src="assets/videos/full-paper-video.mp4" type="video/mp4">Your browser does not support the video element.</video>
+        <video controls muted playsinline preload="metadata" poster="assets/images/full-video-poster-placeholder.png"><source src="https://raw.githubusercontent.com/mehranraisi/f-erg-paper/main/assets/videos/full-paper-video.mp4" type="video/mp4">Your browser does not support the video element.</video>
         <figcaption><strong>Full paper video.</strong> Framework, simulations, and real-robot evaluations.</figcaption>
       </figure>
     </section>
@@ -120,13 +122,13 @@
 
         <article class="study" id="study-1">
           <header class="study-header"><p class="study-number">01</p><div><p class="study-type">Geometric-constraint comparison</p><h3>Four controllers near an obstacle</h3><p>F-ERG tightened, F-ERG nominal, PD-G, and MPC are evaluated under the same disturbance. Robot motion and minimum clearance are synchronized to expose the different safety margins.</p></div></header>
-          <figure class="paper-figure result-video ratio-s1"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-1-four-controller-poster.webp"><source src="assets/videos/scenario-1-four-controller-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>Four controller responses and their minimum robot–obstacle distances on a shared timeline.</figcaption></figure>
+          <figure class="paper-figure result-video ratio-s1"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-1-four-controller-poster.webp"><source src="https://raw.githubusercontent.com/mehranraisi/f-erg-paper/main/assets/videos/scenario-1-four-controller-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>Four controller responses and their minimum robot–obstacle distances on a shared timeline.</figcaption></figure>
           <div class="finding"><span>Finding</span><p>The comparison isolates the additional geometric margin introduced by tube tightening while retaining PD-G and MPC as common-timeline baselines.</p></div>
         </article>
 
         <article class="study" id="study-2">
           <header class="study-header"><p class="study-number">02</p><div><p class="study-type">Interaction-force regulation</p><h3>Enforcing an inadmissible force request</h3><p>F-ERG and a conventional PD controller execute the same contact task while the requested force exceeds the prescribed bound.</p></div></header>
-          <figure class="paper-figure result-video ratio-s2"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-2-ferg-vs-pd-poster.webp"><source src="assets/videos/scenario-2-ferg-vs-pd-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>F-ERG and PD responses with synchronized interaction-force evolution.</figcaption></figure>
+          <figure class="paper-figure result-video ratio-s2"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-2-ferg-vs-pd-poster.webp"><source src="https://raw.githubusercontent.com/mehranraisi/f-erg-paper/main/assets/videos/scenario-2-ferg-vs-pd-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>F-ERG and PD responses with synchronized interaction-force evolution.</figcaption></figure>
           <div class="finding"><span>Finding</span><p>F-ERG arrests the governed force reference at the admissible boundary. Tracking feedback alone does not provide the PD controller with an explicit mechanism for enforcing that force constraint.</p></div>
         </article>
       </div>
@@ -136,19 +138,19 @@
 
         <article class="study" id="study-3">
           <header class="study-header"><p class="study-number">03</p><div><p class="study-type">External-force compensation</p><h3>Clearance under sudden loading</h3><p>Tightened and nominal F-ERG are evaluated during repeated application of a 2.5 kg payload near a rigid box. Both robot trials are aligned with clearance, tracking, DSM, and force measurements.</p></div></header>
-          <figure class="paper-figure result-video ratio-s3"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-3-six-panel-poster.webp"><source src="assets/videos/scenario-3-six-panel-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>Green solid: F-ERG tightened. Orange dotted: F-ERG nominal. All six panels share one timeline.</figcaption></figure>
+          <figure class="paper-figure result-video ratio-s3"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-3-six-panel-poster.webp"><source src="https://raw.githubusercontent.com/mehranraisi/f-erg-paper/main/assets/videos/scenario-3-six-panel-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>Green solid: F-ERG tightened. Orange dotted: F-ERG nominal. All six panels share one timeline.</figcaption></figure>
           <div class="finding"><span>Finding</span><p>Nominal F-ERG reaches zero effective clearance and contacts the box. Tightened F-ERG preserves positive clearance by reserving a deviation margin, with a corresponding increase in joint-tracking error.</p></div>
         </article>
 
         <article class="study" id="study-4">
           <header class="study-header"><p class="study-number">04</p><div><p class="study-type">Interaction-force regulation</p><h3>Admissible and inadmissible force requests</h3><p>The robot presses an independently instrumented PILZ sensor. Robot response, measured force, and DSM evolution are synchronized for requests below and above the prescribed limit.</p></div></header>
-          <figure class="paper-figure result-video ratio-s4"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-4-force-request-poster.webp"><source src="assets/videos/scenario-4-force-request-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>Admissible and inadmissible force requests with their force and Dynamic Safety Margin evolution.</figcaption></figure>
+          <figure class="paper-figure result-video ratio-s4"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-4-force-request-poster.webp"><source src="https://raw.githubusercontent.com/mehranraisi/f-erg-paper/main/assets/videos/scenario-4-force-request-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>Admissible and inadmissible force requests with their force and Dynamic Safety Margin evolution.</figcaption></figure>
           <div class="finding"><span>Finding</span><p>A positive DSM permits the feasible request to be reached. For the infeasible request, the DSM reaches zero and stops reference evolution before the force constraint is violated.</p></div>
         </article>
 
         <article class="study" id="study-5">
           <header class="study-header"><p class="study-number">05</p><div><p class="study-type">Observer ablation</p><h3>Payload transport with and without wrench estimation</h3><p>The same payload-transport task is performed with the momentum observer enabled and disabled. Both trials are synchronized with Cartesian and joint-space tracking errors.</p></div></header>
-          <figure class="paper-figure result-video ratio-s5"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-5-observer-ablation-poster.webp"><source src="assets/videos/scenario-5-observer-ablation-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>Green solid: observer enabled. Orange dashed: observer disabled. Shading marks the payload-holding interval.</figcaption></figure>
+          <figure class="paper-figure result-video ratio-s5"><video controls muted playsinline preload="metadata" poster="assets/images/scenario-5-observer-ablation-poster.webp"><source src="https://raw.githubusercontent.com/mehranraisi/f-erg-paper/main/assets/videos/scenario-5-observer-ablation-comparison.mp4" type="video/mp4">Your browser does not support the video element.</video><figcaption>Green solid: observer enabled. Orange dashed: observer disabled. Shading marks the payload-holding interval.</figcaption></figure>
           <div class="finding"><span>Finding</span><p>Supplying the estimated payload wrench to the compensation channel reduces the sustained Cartesian and joint-space tracking errors observed without compensation.</p></div>
           <p class="scope-note"><strong>Scope.</strong> This ablation evaluates observer-based compensation in the closed loop; it is not an independent validation of wrench-estimation accuracy or statistical significance.</p>
         </article>
@@ -163,15 +165,15 @@
       </div>
       <div class="application-grid page">
         <figure class="application-item">
-          <video controls muted loop playsinline preload="metadata" poster="assets/images/application-insertion-poster.webp"><source src="assets/videos/more/S3-exp1_trimmed.mp4" type="video/mp4">Your browser does not support the video element.</video>
+          <video controls muted loop playsinline preload="metadata" poster="assets/images/application-insertion-poster.webp"><source src="https://raw.githubusercontent.com/mehranraisi/f-erg-paper/main/assets/videos/more/S3-exp1_trimmed.mp4" type="video/mp4">Your browser does not support the video element.</video>
           <figcaption><h3>Constrained insertion</h3><p>Inserting the dumbbell into the shaft while maintaining controlled contact with the environment.</p></figcaption>
         </figure>
         <figure class="application-item">
-          <video controls muted loop playsinline preload="metadata" poster="assets/images/application-cleaning-poster.webp"><source src="assets/videos/more/S4-exp8_trimmed.mp4" type="video/mp4">Your browser does not support the video element.</video>
+          <video controls muted loop playsinline preload="metadata" poster="assets/images/application-cleaning-poster.webp"><source src="https://raw.githubusercontent.com/mehranraisi/f-erg-paper/main/assets/videos/more/S4-exp8_trimmed.mp4" type="video/mp4">Your browser does not support the video element.</video>
           <figcaption><h3>Surface cleaning</h3><p>Maintaining sustained contact while moving across and cleaning the whiteboard surface.</p></figcaption>
         </figure>
         <figure class="application-item">
-          <video controls muted loop playsinline preload="metadata" poster="assets/images/application-pushing-poster.webp"><source src="assets/videos/more/S5-exp7_trimmed.mp4" type="video/mp4">Your browser does not support the video element.</video>
+          <video controls muted loop playsinline preload="metadata" poster="assets/images/application-pushing-poster.webp"><source src="https://raw.githubusercontent.com/mehranraisi/f-erg-paper/main/assets/videos/more/S5-exp7_trimmed.mp4" type="video/mp4">Your browser does not support the video element.</video>
           <figcaption><h3>Object pushing</h3><p>Regulating interaction with the environment while pushing and repositioning a box.</p></figcaption>
         </figure>
       </div>
