@@ -55,6 +55,8 @@ The website uses optimized public figures, posters, and pre-composited compariso
 
 When a document becomes public, replace its `href="#"` in `index.html` with the relative filename and remove the “Coming soon” label.
 
+The masthead contains separate placeholders for the preprint and final published paper. To activate either one, replace its `href="#"`, remove `aria-disabled="true"` and `data-pending-link`, then replace the “Link forthcoming” text with the venue or repository name.
+
 ### Logos (`assets/logos/`)
 
 Add only official, approved public logo files for Robotics & Multibody Mechanics, AI Lab, and Vrije Universiteit Brussel. Replace the text placeholders in the footer after confirming the files and usage rules.

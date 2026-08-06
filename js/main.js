@@ -13,6 +13,9 @@
       }
     });
   }
+
+  document.querySelectorAll('[data-pending-link]').forEach((link) => link.addEventListener('click', (event) => event.preventDefault()));
+
   const sectionLinks = [...document.querySelectorAll('.nav-links a')];
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
