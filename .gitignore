@@ -18,6 +18,8 @@ confidential/
 internal/
 *.yaml
 *.yml
+!.github/workflows/*.yaml
+!.github/workflows/*.yml
 *.bag
 *.db3
 *.mat

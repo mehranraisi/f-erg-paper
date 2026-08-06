@@ -67,12 +67,13 @@ The author section links to the LinkedIn profiles supplied by the authors. Portr
 
 ## Publishing
 
-In the GitHub repository settings, configure GitHub Pages to publish from:
+GitHub Pages is deployed by `.github/workflows/pages.yml`. In the GitHub repository settings, configure:
 
 ```text
-Branch: main
-Directory: /root
+Settings → Pages → Build and deployment → Source: GitHub Actions
 ```
+
+The workflow runs on pushes to `main` and can also be started manually from the Actions tab. Its Pages polling timeout is 30 minutes to accommodate GitHub-side deployment queue delays.
 
 Update the canonical URL in `index.html` before publishing. The site uses only relative paths, so it works as a project page under a repository subdirectory.
 
