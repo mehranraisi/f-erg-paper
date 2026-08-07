@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository hosts the public project page for the paper **“Force-Regulated Explicit Reference Governors for Contact-rich Manipulation.”** It is a static website made with HTML, CSS, and minimal vanilla JavaScript. The implementation is not publicly released.
+This repository hosts the public project page for the paper **“Force-Regulated Explicit Reference Governors for Manipulator.”** It is a static website made with HTML, CSS, and minimal vanilla JavaScript. The implementation is not publicly released.
 
 > **Before every push, verify that the staged files contain only public website material. This repository must never be initialized inside the confidential research-code directory.**
 
